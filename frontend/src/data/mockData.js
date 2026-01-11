@@ -1,4 +1,49 @@
 // Mock data for Mukshi pet marketplace
+// Mock users for authentication
+export const mockUsers = [
+  {
+    id: 'u1',
+    name: 'Rajesh Kumar',
+    email: 'rajesh@example.com',
+    phone: '9876543210',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Rajesh',
+    role: 'common',
+    verified: true,
+    premium: true,
+    address: '123 MG Road',
+    city: 'Mumbai',
+    state: 'Maharashtra',
+    pincode: '400001'
+  },
+  {
+    id: 'u2',
+    name: 'Dr. Priya Sharma',
+    email: 'priya@example.com',
+    phone: '9876543211',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Priya',
+    role: 'doctor',
+    verified: true,
+    premium: false,
+    address: '456 Park Street',
+    city: 'Delhi',
+    state: 'Delhi',
+    pincode: '110001'
+  },
+  {
+    id: 'u3',
+    name: 'Amit Patel',
+    email: 'amit@example.com',
+    phone: '9876543212',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Amit',
+    role: 'petservice',
+    verified: false,
+    premium: false,
+    address: '789 Brigade Road',
+    city: 'Bangalore',
+    state: 'Karnataka',
+    pincode: '560001'
+  }
+];
 
 export const petCategories = [
   { id: 'all', name: 'All Pets', icon: 'PawPrint' },
